@@ -31,6 +31,14 @@
         "description": "quake3e engine",
         "author": "ec-"
     },
+    "Quake3e-void": {
+        "version_type": "git",
+        "version": "konstalker/Quake3e",
+        "link": "[RURL]download_confs/q3e-void-[OS].dconf",
+        "tag": "engine",
+        "description": "quake3e engine built 4 VOID launcher",
+        "author": "KONSTALKER"
+    },
     "kon": {
         "version_type": "url",
         "version": "https://github.com/konstalker/Q3V-1D/raw/refs/heads/[CBRANCH]/version",
